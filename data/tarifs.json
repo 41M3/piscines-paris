@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T13:43:32.794Z",
+  "generatedAt": "2026-11-23T16:04:41.231Z",
   "devise": "€",
   "defaut": {
     "plein": 3.5,
@@ -348,7 +348,7 @@
       "url": "https://www.paris.fr/lieux/centre-sportif-armand-massard-20433",
       "source": "https://www.paris.fr/lieux/centre-sportif-armand-massard-20433",
       "methode": "defaut",
-      "note": "HTTP 404"
+      "note": "tarif non trouvé"
     },
     "20617": {
       "nom": "Piscine Solita Salgado",
