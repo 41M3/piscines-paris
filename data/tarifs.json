@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:00:46.894Z",
+  "generatedAt": "2026-12-07T17:08:04.232Z",
   "devise": "€",
   "defaut": {
     "plein": 3.5,
@@ -109,15 +109,6 @@
       "url": "https://www.paris.fr/lieux/piscine-dunois-2929",
       "source": "https://www.paris.fr/lieux/piscine-dunois-2929",
       "methode": "scrape"
-    },
-    "2930": {
-      "nom": "Piscine Joséphine-Baker",
-      "plein": 3.5,
-      "reduit": 2,
-      "url": "https://www.paris.fr/lieux/piscine-josephine-baker-2930",
-      "source": "https://www.paris.fr/lieux/piscine-josephine-baker-2930",
-      "methode": "defaut",
-      "note": "tarif non trouvé"
     },
     "2931": {
       "nom": "Piscine Aspirant Dunand",
